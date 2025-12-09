@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaskConsole/TaskConsole.csproj" />
+  <Project Path="ToDoListLibrary/ToDoListLibrary.csproj" />
+</Solution>

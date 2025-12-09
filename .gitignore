@@ -1,0 +1,32 @@
+# Build Folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Auto-generated VS Code files
+.vscode/
+.vs/
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+# Logs
+*.log
+
+# Environment Files
+.env
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Dotnet tools
+**/.toolstarget
+**/.toolsconfig
